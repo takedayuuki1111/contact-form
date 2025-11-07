@@ -1,0 +1,76 @@
+.confirm {
+    margin: 50px auto;
+    padding: 40px 20px;
+    max-width: 800px;
+    background-color: #fff;
+    border: 2px solid #c5a76a;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.confirm__heading {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.confirm__table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.confirm__table th {
+    background-color: #c5a76a;
+    color: #fff;
+    font-weight: bold;
+    text-align: left;
+    padding: 12px 15px;
+    width: 30%;
+    border: 1px solid #c5a76a;
+    vertical-align: middle;
+}
+
+.confirm__table td {
+    background-color: #fff;
+    color: #333;
+    padding: 12px 15px;
+    border: 1px solid #c5a76a;
+    vertical-align: middle;
+    word-break: break-all;
+}
+
+.confirm__button-area {
+    text-align: center;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.confirm__button {
+    padding: 12px 40px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.confirm__button--back {
+    background-color: #ccc;
+    color: #333;
+}
+
+.confirm__button--back:hover {
+    background-color: #aaa;
+}
+
+.confirm__button--submit {
+    background-color: #000;
+    color: #fff;
+}
+
+.confirm__button--submit:hover {
+    background-color: #333;
+}

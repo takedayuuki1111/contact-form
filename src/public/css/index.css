@@ -1,0 +1,114 @@
+body {
+    font-family: "Helvetica Neue", "Noto Sans JP", sans-serif;
+    background-color: #f8f6f3;
+    color: #3b2f2f;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background: #fff;
+    border-bottom: 1px solid #d8c3a5;
+    padding: 20px 0;
+    position: relative;
+    text-align: center;
+}
+
+.header__inner {
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.header__logo {
+    color: #a27c5a;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 32px;
+    letter-spacing: 1px;
+    display: inline-block;
+}
+
+.header__nav {
+    position: absolute;
+    top: 50%;
+    right: 30px;
+    transform: translateY(-50%);
+}
+
+.header__logout-button {
+    background-color: #8b7b5e;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.header__logout-button:hover {
+    background-color: #a5936d;
+}
+
+.main {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.main h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 24px;
+    color: #8b6b4d;
+    margin-bottom: 30px;
+}
+
+.main p {
+    color: #5c4a3f;
+    margin-bottom: 40px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #8b6b4d;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    padding: 12px 40px;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    opacity: 0.8;
+}
+
+.button--outline {
+    background-color: transparent;
+    border: 1px solid #8b6b4d;
+    color: #8b6b4d;
+    margin-top: 20px;
+}
+
+.button--outline:hover {
+    background-color: #8b6b4d;
+    color: #fff;
+}
+
+.tel-field {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tel-field input {
+    width: 30%;
+    text-align: center;
+}
+
+.tel-field .hyphen {
+    color: #888;
+}
